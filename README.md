@@ -1,7 +1,7 @@
-- 👋 Hi, I’m Olayinka Josiah Ajayi
-- 👀 I’m interested in Video Representation Learning and Graph Neural Networks
-- 🌱 I’m currently a PhD student at the MathSys CDT, University of Warwick
-- 💞️ I’m looking to collaborate on research related to Video Representation Learning and Graph Neural Networks.
+- 👋 Hi, I’m Olayinka Josiah Ajayi, a Mathematician by choice.
+- 👀 I’m interested in Representation Learning; Graph Neural Networks; Activity recognition.
+- 🌱 I’m currently a Research Fellow at the School of Engineering and Informatics, University of Sussex.
+- 💞️ I’m looking to collaborate on interesting research.
 - 📫 How to reach me: LinkedIn... Olayinka Josiah Ajayi.
 
 <!---
