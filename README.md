@@ -32,4 +32,5 @@ My research uses structure, geometry and uncertainty explicitly: graph represent
 ## Contact
 
 - University profile: https://profiles.sussex.ac.uk/p659805-olayinka-ajayi
+- ORCID: https://orcid.org/0000-0002-0215-4578
 - LinkedIn: https://www.linkedin.com/in/olayinka-josiah-ajayi-5530b1115
